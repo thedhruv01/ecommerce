@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MobileAdda - Buy & Sell Phones</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f3f6;
+}
+
+/* Header */
+header {
+    background: #111;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #00d4ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #00d4ff, #090979);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: white;
+    color: #090979;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #111;
+    color: white;
+}
+
+/* Phones Section */
+.section {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+.phone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.price {
+    color: #090979;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Sell Form */
+.sell-form {
+    background: white;
+    padding: 40px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.sell-form input,
+.sell-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.sell-form button {
+    width: 100%;
+    padding: 12px;
+    background: #090979;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sell-form button:hover {
+    background: #00d4ff;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MobileAdda</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#buy">Buy</a>
+        <a href="#sell">Sell</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <h2>Best Place to Buy & Sell Phones</h2>
+    <p>Get the best price for your old phone or buy refurbished phones at low price.</p>
+    <a href="#" class="btn">Explore Phones</a>
+</section>
+
+<section class="section">
+    <h2>Available Phones</h2>
+    <div class="phone-grid">
+
+        <div class="card">
+            <img src="iphone.jpg" alt="">
+            <h3>iPhone 14</h3>
+            <p class="price">₹55,000</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <img src="Samsung.jpg" alt="">
+            <h3>Samsung S23</h3>
+            <p class="price">₹48,000</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <img src="oneplus.jpg" alt="">
+            <h3>OnePlus 12</h3>
+            <p class="price">₹42,000</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Sell Your Phone</h2>
+    <div class="sell-form">
+        <input type="text" placeholder="Phone Model">
+        <input type="number" placeholder="Expected Price">
+        <select>
+            <option>Condition</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+        </select>
+        <button>Submit</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MobileAdda | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
